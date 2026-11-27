@@ -1,0 +1,13 @@
+{
+  "stats": {
+    "bank_rows": 11165,
+    "unique_bank_ids": 10388,
+    "source_files_present": 8546,
+    "source_declarations_inspected": 20215,
+    "base_catalog_targets": 3925,
+    "matching_pairs": 0,
+    "distinct_target_matches": 0,
+    "unmerged_targets": 0
+  },
+  "matches": []
+}
